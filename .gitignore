@@ -1,4 +1,0 @@
-venv/
-*.bin
-*.bin.gz
-__pycache__/
